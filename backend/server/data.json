@@ -1,0 +1,615 @@
+{
+  "users": [
+    {
+      "id": "u_admin",
+      "name": "System Administrator",
+      "email": "admin@multimart.com",
+      "password": "admin123",
+      "role": "ADMIN",
+      "isBlocked": false
+    },
+    {
+      "id": "u_tech",
+      "name": "Alex (Tech Galaxy)",
+      "email": "tech@multimart.com",
+      "password": "vendor123",
+      "role": "VENDOR",
+      "isBlocked": false,
+      "storeId": "store_tech"
+    },
+    {
+      "id": "u_style",
+      "name": "Sarah (Style Studio)",
+      "email": "style@multimart.com",
+      "password": "vendor123",
+      "role": "VENDOR",
+      "isBlocked": false,
+      "storeId": "store_style"
+    },
+    {
+      "id": "u_customer1",
+      "name": "Customer",
+      "email": "customer1@gmail.com",
+      "password": "customer123",
+      "role": "CUSTOMER",
+      "isBlocked": false
+    },
+    {
+      "id": "u_customer2",
+      "name": "Jane Smith",
+      "email": "customer2@gmail.com",
+      "password": "customer123",
+      "role": "CUSTOMER",
+      "isBlocked": false
+    },
+    {
+      "id": "u_4ragmnq",
+      "name": "Dastha",
+      "email": "6302701260@multimart.com",
+      "mobile": "6302701260",
+      "role": "CUSTOMER",
+      "isBlocked": false
+    }
+  ],
+  "stores": [
+    {
+      "id": "store_tech",
+      "userId": "u_tech",
+      "storeName": "Tech Galaxy Store",
+      "storeDescription": "Your ultimate hub for premium consumer electronics, mechanical keyboards, and audio gadgets.",
+      "isApproved": true,
+      "status": "approved",
+      "createdAt": "2026-05-20T10:00:00Z"
+    },
+    {
+      "id": "store_style",
+      "userId": "u_style",
+      "storeName": "Style Studio Store",
+      "storeDescription": "Curated premium fashion, leather backpacks, and high-quality utility garments.",
+      "isApproved": true,
+      "status": "approved",
+      "createdAt": "2026-05-21T12:00:00Z"
+    }
+  ],
+  "categories": [
+    {
+      "id": "cat_electronics",
+      "name": "Electronics",
+      "description": "Smart wearables, audio gears, and technical accessories."
+    },
+    {
+      "id": "cat_fashion",
+      "name": "Fashion & Apparel",
+      "description": "Backpacks, clothing, and stylish everyday essentials."
+    },
+    {
+      "id": "cat_books",
+      "name": "Books & Stationery",
+      "description": "Journals, fountain pens, and writing aesthetics."
+    },
+    {
+      "id": "cat_home",
+      "name": "Home & Kitchen",
+      "description": "Aesthetic mugs, brewing apparatus, and lighting."
+    },
+    {
+      "id": "cat_sports",
+      "name": "Sports & Outdoors",
+      "description": "Water bottles, fitness wear, and trail accessories."
+    }
+  ],
+  "products": [
+    {
+      "id": "prod_headphones",
+      "vendorId": "store_tech",
+      "storeName": "Tech Galaxy Store",
+      "title": "Noise-Cancelling Wireless Headphones",
+      "description": "Experience absolute acoustic isolation. Equipped with hybrid active noise-cancelling technology, 40 hours long battery runtime, hi-res sound, and memory-foam ear cushions.",
+      "price": 10499,
+      "stock": 45,
+      "category": "Electronics",
+      "imageUrl": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&auto=format&fit=crop&q=80",
+      "ratingValue": 4.8,
+      "ratingCount": 15
+    },
+    {
+      "id": "prod_keyboard",
+      "vendorId": "store_tech",
+      "storeName": "Tech Galaxy Store",
+      "title": "Ergonomic Mechanical Keyboard",
+      "description": "Tactile mechanical key switches, premium CNC aluminum base chassis, customizable RGB LEDs, and solid high-durability double-shot PBT keycaps.",
+      "price": 3499,
+      "stock": 12,
+      "category": "Electronics",
+      "imageUrl": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=600&auto=format&fit=crop&q=80",
+      "ratingValue": 4.5,
+      "ratingCount": 8
+    },
+    {
+      "id": "prod_watch",
+      "vendorId": "store_tech",
+      "storeName": "Tech Galaxy Store",
+      "title": "Amoled Smart Fitness Watch",
+      "description": "Monitor sleep metrics, oxygen levels, real-time stress rates, 15+ sport profiles, 1.4-inch high-resolution custom AMOLED screen, and water resistance up to 50 meters.",
+      "price": 2499,
+      "stock": 30,
+      "category": "Electronics",
+      "imageUrl": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&auto=format&fit=crop&q=80",
+      "ratingValue": 4.2,
+      "ratingCount": 5
+    },
+    {
+      "id": "prod_backpack",
+      "vendorId": "store_style",
+      "storeName": "Style Studio Store",
+      "title": "Waterproof Minimalist Backpack",
+      "description": "Premium full-grain leather outer shell with heavy-duty weatherproofing, containing padded 16-inch notebook sub-sleeves, metal buckles, and quick-travel passport pockets.",
+      "price": 1999,
+      "stock": 25,
+      "category": "Fashion & Apparel",
+      "imageUrl": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600&auto=format&fit=crop&q=80",
+      "ratingValue": 4.7,
+      "ratingCount": 22
+    },
+    {
+      "id": "prod_hoodie",
+      "vendorId": "store_style",
+      "storeName": "Style Studio Store",
+      "title": "Premium Heavyweight Cotton Hoodie",
+      "description": "Constructed from 450gsm double-brushed organic cotton, providing structured shoulders, clean flatlock-stitched seams, and a cozy oversized fit.",
+      "price": 1499,
+      "stock": 50,
+      "category": "Fashion & Apparel",
+      "imageUrl": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=600&auto=format&fit=crop&q=80",
+      "ratingValue": 4.4,
+      "ratingCount": 14
+    },
+    {
+      "id": "prod_journal",
+      "vendorId": "store_style",
+      "storeName": "Style Studio Store",
+      "title": "Hardcover Classic Leather Journal",
+      "description": "Beautiful tan leather bindings, 240 heavyweight unruled pages made sustainably from chemical-free bamboo pulp, perfect for sketching and calligraphy.",
+      "price": 399,
+      "stock": 120,
+      "category": "Books & Stationery",
+      "imageUrl": "https://images.unsplash.com/photo-1531346878377-a5be20888e57?w=600&auto=format&fit=crop&q=80",
+      "ratingValue": 4.9,
+      "ratingCount": 19
+    },
+    {
+      "id": "prod_bottle",
+      "vendorId": "store_style",
+      "storeName": "Style Studio Store",
+      "title": "Double-Walled Steel Flask",
+      "description": "Keeps drinks frosty for 24 hours or steaming hot for 12 hours. Premium kitchen-grade stainless steel inside with sweatproof powder grip finish.",
+      "price": 699,
+      "stock": 80,
+      "category": "Sports & Outdoors",
+      "imageUrl": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=600&auto=format&fit=crop&q=80",
+      "ratingValue": 4.3,
+      "ratingCount": 9
+    },
+    {
+      "id": "prod_frenchpress",
+      "vendorId": "store_tech",
+      "storeName": "Tech Galaxy Store",
+      "title": "French Press Borosilicate Brewer",
+      "description": "Made of heavy thermal borosilicate glass and dynamic double-mesh filtration. Brews full-bodied aromatic coffee or loose leaf tea easily.",
+      "price": 799,
+      "stock": 40,
+      "category": "Home & Kitchen",
+      "imageUrl": "https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=600&auto=format&fit=crop&q=80",
+      "ratingValue": 4.6,
+      "ratingCount": 11
+    },
+    {
+      "id": "prod_dress_summer",
+      "vendorId": "store_style",
+      "storeName": "Style Studio Store",
+      "title": "Floral Summer Midi Dress",
+      "description": "A breezy summer dress crafted from breathable linen-blend weave, featuring a delicate vintage floral print, tiered hemline, and adjustable strap shoulders.",
+      "price": 999,
+      "stock": 35,
+      "category": "Fashion & Apparel",
+      "imageUrl": "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=600&auto=format&fit=crop&q=80",
+      "ratingValue": 4.6,
+      "ratingCount": 18
+    },
+    {
+      "id": "prod_shoes_sneakers",
+      "vendorId": "store_style",
+      "storeName": "Style Studio Store",
+      "title": "Classic Leather Urban Sneakers",
+      "description": "Timeless style meets modern everyday cushioning. Supple full-grain leather construction with custom contoured insoles and sustainable natural gum rubber outsoles.",
+      "price": 1799,
+      "stock": 20,
+      "category": "Fashion & Apparel",
+      "imageUrl": "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=600&auto=format&fit=crop&q=80",
+      "ratingValue": 4.8,
+      "ratingCount": 32
+    },
+    {
+      "id": "prod_slippers_cozy",
+      "vendorId": "store_style",
+      "storeName": "Style Studio Store",
+      "title": "Memory Foam Indoor Slippers",
+      "description": "Plush shearling-lined slides featuring triple-density memory foam padding. Breathable waffle knit uppers provide cozy, quiet steps all day long.",
+      "price": 349,
+      "stock": 65,
+      "category": "Fashion & Apparel",
+      "imageUrl": "https://images.unsplash.com/photo-1603561591411-07134e71a2a9?w=600&auto=format&fit=crop&q=80",
+      "ratingValue": 4.5,
+      "ratingCount": 14
+    },
+    {
+      "id": "prod_dress_evening",
+      "vendorId": "store_style",
+      "storeName": "Style Studio Store",
+      "title": "Elegant Pure Silk Evening Gown",
+      "description": "Luxurious pure mulberry silk gown in emerald hue, flowing profile with cowl neckline, thigh slit, and fine adjustable criss-cross back laces.",
+      "price": 2499,
+      "stock": 15,
+      "category": "Fashion & Apparel",
+      "imageUrl": "https://images.unsplash.com/photo-1566174053879-31528523f8ae?w=600&auto=format&fit=crop&q=80",
+      "ratingValue": 4.9,
+      "ratingCount": 7
+    },
+    {
+      "id": "prod_slippers_slides",
+      "vendorId": "store_style",
+      "storeName": "Style Studio Store",
+      "title": "Cushioned Waterproof Slide Slippers",
+      "description": "Super light EVA contour-molded slides. Completely waterproof, rapid drying, and featuring an anti-slip textured grip base. Great for pool, deck or shower.",
+      "price": 299,
+      "stock": 110,
+      "category": "Fashion & Apparel",
+      "imageUrl": "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=600&auto=format&fit=crop&q=80",
+      "ratingValue": 4.3,
+      "ratingCount": 25
+    },
+    {
+      "id": "prod_shoes_running",
+      "vendorId": "store_style",
+      "storeName": "Style Studio Store",
+      "title": "Pro-Lite Athletic Running Shoes",
+      "description": "Engineered mesh uppers for active heat dissipation, fortified carbon-fiber plate midsole, and shock absorption foam engineered for marathon sprints.",
+      "price": 1999,
+      "stock": 28,
+      "category": "Fashion & Apparel",
+      "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&auto=format&fit=crop&q=80",
+      "ratingValue": 4.7,
+      "ratingCount": 41
+    },
+    {
+      "id": "prod_usb_mic",
+      "vendorId": "store_tech",
+      "storeName": "Tech Galaxy Store",
+      "title": "Studio-Grade USB Microphone",
+      "description": "Professional cardioid condenser microphone with custom pop filter, zero-latency headphone output monitoring, mute switch, and stable desktop boom arm mounting.",
+      "price": 4999,
+      "stock": 20,
+      "category": "Electronics",
+      "imageUrl": "https://images.unsplash.com/photo-1590608897129-79da98d15969?w=600&auto=format&fit=crop&q=80",
+      "ratingValue": 4.7,
+      "ratingCount": 16
+    },
+    {
+      "id": "prod_fountain_pen",
+      "vendorId": "store_style",
+      "storeName": "Style Studio Store",
+      "title": "Chased Brass Fountain Pen",
+      "description": "Crafted from heavy solid unfinished brass, featuring an ultra-smooth fine gold-plated nib, converter filling mechanism, and aged leather gift sleeve.",
+      "price": 1299,
+      "stock": 35,
+      "category": "Books & Stationery",
+      "imageUrl": "https://images.unsplash.com/photo-1583485088034-697b5bc54ccd?w=600&auto=format&fit=crop&q=80",
+      "ratingValue": 4.8,
+      "ratingCount": 12
+    },
+    {
+      "id": "prod_desk_lamp",
+      "vendorId": "store_tech",
+      "storeName": "Tech Galaxy Store",
+      "title": "Minimalist Wooden Desk Lamp",
+      "description": "Dimmable warm glow LED with a solid matte-finish oak timber base and a charcoal fabric-wrapped power cable. Sleek control-knob touch adjustments.",
+      "price": 1899,
+      "stock": 15,
+      "category": "Home & Kitchen",
+      "imageUrl": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=600&auto=format&fit=crop&q=80",
+      "ratingValue": 4.6,
+      "ratingCount": 14
+    },
+    {
+      "id": "prod_yoga_mat",
+      "vendorId": "store_style",
+      "storeName": "Style Studio Store",
+      "title": "Eco-Friendly Cork Yoga Mat",
+      "description": "6mm non-toxic natural cork and textured tree rubber backing. Extreme non-slip wet grip, lightweight and complete with durable cotton carrying strap.",
+      "price": 1599,
+      "stock": 20,
+      "category": "Sports & Outdoors",
+      "imageUrl": "https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?w=600&auto=format&fit=crop&q=80",
+      "ratingValue": 4.5,
+      "ratingCount": 8
+    },
+    {
+      "id": "prod_ceramic_mug",
+      "vendorId": "store_tech",
+      "storeName": "Tech Galaxy Store",
+      "title": "Artisanal Speckled Ceramic Mug",
+      "description": "Hand-crafted sand clay stoneware with a semi-matte raw speckled glaze. Generous 400ml capacity, perfect for slow mornings and specialty pour-overs.",
+      "price": 599,
+      "stock": 45,
+      "category": "Home & Kitchen",
+      "imageUrl": "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=600&auto=format&fit=crop&q=80",
+      "ratingValue": 4.9,
+      "ratingCount": 20
+    },
+    {
+      "id": "prod_wool_scarf",
+      "vendorId": "store_style",
+      "storeName": "Style Studio Store",
+      "title": "Pure Merino Wool Scarf",
+      "description": "Spun from 100% fine Tasmanian Merino wool, providing classic ribbed stitch, superior lightweight temperature regulation, and elegant fringe edges.",
+      "price": 1199,
+      "stock": 22,
+      "category": "Fashion & Apparel",
+      "imageUrl": "https://images.unsplash.com/photo-1520635360276-79f3dbd809f6?w=600&auto=format&fit=crop&q=80",
+      "ratingValue": 4.7,
+      "ratingCount": 11
+    },
+    {
+      "id": "prod_projector_4k",
+      "vendorId": "store_tech",
+      "storeName": "Tech Galaxy Store",
+      "title": "Ultra-Portable 4K Mini Projector",
+      "description": "Incredible pocket-sized projection with crystal clear 4K decode, built-in cinema speakers, instant auto-keystone correction, and seamless dual-band Wi-Fi streaming.",
+      "price": 14999,
+      "stock": 24,
+      "category": "Electronics",
+      "imageUrl": "https://images.unsplash.com/photo-1535016120720-40c646be5580?w=600&auto=format&fit=crop&q=80",
+      "ratingValue": 4.9,
+      "ratingCount": 17
+    },
+    {
+      "id": "prod_anc_earbuds",
+      "vendorId": "store_tech",
+      "storeName": "Tech Galaxy Store",
+      "title": "Active Noise-Cancelling Earbuds",
+      "description": "True wireless ergonomics featuring 32dB hybrid active noise cancellation, custom graphene dynamic drivers, beamforming voice microphones, and an elegant charging pod.",
+      "price": 2999,
+      "stock": 40,
+      "category": "Electronics",
+      "imageUrl": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=600&auto=format&fit=crop&q=80",
+      "ratingValue": 4.6,
+      "ratingCount": 14
+    },
+    {
+      "id": "prod_trench_coat",
+      "vendorId": "store_style",
+      "storeName": "Style Studio Store",
+      "title": "Classic Canvas Trench Coat",
+      "description": "Elegant double-breasted outer drape meticulously structured with heavy-duty rainproof cotton canvas, premium faux tortoiseshell buttons, and adjustable cuff straps.",
+      "price": 3499,
+      "stock": 15,
+      "category": "Fashion & Apparel",
+      "imageUrl": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=600&auto=format&fit=crop&q=80",
+      "ratingValue": 4.8,
+      "ratingCount": 9
+    },
+    {
+      "id": "prod_polarized_glasses",
+      "vendorId": "store_style",
+      "storeName": "Style Studio Store",
+      "title": "Polarized Acetate Sunglasses",
+      "description": "Timeless retro frames crafted from luxurious biodegradable bio-acetate, featuring Category 3 scratch-resistant polarized dark lenses for full UV400 shield.",
+      "price": 1199,
+      "stock": 35,
+      "category": "Fashion & Apparel",
+      "imageUrl": "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=600&auto=format&fit=crop&q=80",
+      "ratingValue": 4.5,
+      "ratingCount": 21
+    },
+    {
+      "id": "prod_linen_sketchbook",
+      "vendorId": "store_style",
+      "storeName": "Style Studio Store",
+      "title": "Softbound Linen Sketchbook",
+      "description": "Encased in a raw natural linen soft hardcover. Rich lay-flat spine with 160 pages of heavyweight 120gsm dotted archival paper, optimized for drawings, ink, and journaling.",
+      "price": 499,
+      "stock": 75,
+      "category": "Books & Stationery",
+      "imageUrl": "https://images.unsplash.com/photo-1512820790803-83ca734da794?w=600&auto=format&fit=crop&q=80",
+      "ratingValue": 4.7,
+      "ratingCount": 18
+    },
+    {
+      "id": "prod_concrete_holder",
+      "vendorId": "store_style",
+      "storeName": "Style Studio Store",
+      "title": "Minimalist Concrete Pen Holder",
+      "description": "Exquisitely cast from architectural-grade terrazzo stone concrete. Heavyweight geometric desk organizer designed to cradle and display your finest writing instruments.",
+      "price": 599,
+      "stock": 30,
+      "category": "Books & Stationery",
+      "imageUrl": "https://images.unsplash.com/photo-1513542789411-b6a5d4f31634?w=600&auto=format&fit=crop&q=80",
+      "ratingValue": 4.4,
+      "ratingCount": 8
+    },
+    {
+      "id": "prod_electric_kettle",
+      "vendorId": "store_tech",
+      "storeName": "Tech Galaxy Store",
+      "title": "Gooseneck Electric Water Kettle",
+      "description": "Master the art of pour-over extraction. Boasts 1-degree real-time temperature selection, rapid brew element, high-angled precise gooseneck spout, and a sleek matte finish.",
+      "price": 2899,
+      "stock": 18,
+      "category": "Home & Kitchen",
+      "imageUrl": "https://images.unsplash.com/photo-1595122245595-2aa2b879f743?w=600&auto=format&fit=crop&q=80",
+      "ratingValue": 4.8,
+      "ratingCount": 12
+    },
+    {
+      "id": "prod_stone_humidifier",
+      "vendorId": "store_tech",
+      "storeName": "Tech Galaxy Store",
+      "title": "Handcrafted Porcelain Stone Humidifier",
+      "description": "Encased in genuine sculpted ceramic porcelain. Leverages ultrasonic cold mist output to hydrate and balance indoor environments with absolute whisper-quiet performance.",
+      "price": 1999,
+      "stock": 25,
+      "category": "Home & Kitchen",
+      "imageUrl": "https://images.unsplash.com/photo-1602928321679-560bb453f190?w=600&auto=format&fit=crop&q=80",
+      "ratingValue": 4.6,
+      "ratingCount": 14
+    },
+    {
+      "id": "prod_trail_backpack",
+      "vendorId": "store_style",
+      "storeName": "Style Studio Store",
+      "title": "Heavy-Duty Ripstop Trail Backpack",
+      "description": "A high-capacity 45-liter hydration-ready technical rucksack made from tear-resistant ballistic ripstop nylon. Equipped with orthopedic compression straps and a hideaway waterproof hood.",
+      "price": 2999,
+      "stock": 16,
+      "category": "Sports & Outdoors",
+      "imageUrl": "https://images.unsplash.com/photo-1622560480605-d83c853bc5c3?w=600&auto=format&fit=crop&q=80",
+      "ratingValue": 4.9,
+      "ratingCount": 11
+    },
+    {
+      "id": "prod_digital_rope",
+      "vendorId": "store_style",
+      "storeName": "Style Studio Store",
+      "title": "Smart Digital Skipping Rope",
+      "description": "Track your drills effortlessly. Syncs via Bluetooth to monitor jumps, interval timing, and energy burned, featuring comfortable nonslip sweatproof grip bases.",
+      "price": 899,
+      "stock": 50,
+      "category": "Sports & Outdoors",
+      "imageUrl": "https://images.unsplash.com/photo-1434596994579-583cf82d2aa9?w=600&auto=format&fit=crop&q=80",
+      "ratingValue": 4.3,
+      "ratingCount": 26
+    }
+  ],
+  "carts": [
+    {
+      "userId": "u_customer1",
+      "items": [
+        {
+          "productId": "prod_headphones",
+          "title": "Noise-Cancelling Wireless Headphones",
+          "price": 15120,
+          "imageUrl": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&auto=format&fit=crop&q=80",
+          "quantity": 1,
+          "vendorId": "store_tech"
+        }
+      ]
+    },
+    {
+      "userId": "u_4ragmnq",
+      "items": []
+    }
+  ],
+  "wishlists": [
+    {
+      "userId": "u_customer1",
+      "productIds": [
+        "prod_keyboard",
+        "prod_journal"
+      ]
+    },
+    {
+      "userId": "u_4ragmnq",
+      "productIds": []
+    }
+  ],
+  "orders": [
+    {
+      "id": "ord_101",
+      "userId": "u_customer1",
+      "customerName": "Customer",
+      "customerEmail": "customer1@gmail.com",
+      "totalAmount": 25440,
+      "status": "Confirmed",
+      "createdAt": "2026-05-27T08:30:14Z",
+      "items": [
+        {
+          "productId": "prod_keyboard",
+          "title": "Ergonomic Mechanical Keyboard",
+          "price": 10320,
+          "quantity": 1,
+          "vendorId": "store_tech"
+        },
+        {
+          "productId": "prod_headphones",
+          "title": "Noise-Cancelling Wireless Headphones",
+          "price": 15120,
+          "quantity": 1,
+          "vendorId": "store_tech"
+        }
+      ]
+    },
+    {
+      "id": "ord_102",
+      "userId": "u_customer2",
+      "customerName": "Jane Smith",
+      "customerEmail": "customer2@gmail.com",
+      "totalAmount": 5200,
+      "status": "Delivered",
+      "createdAt": "2026-05-25T14:15:22Z",
+      "items": [
+        {
+          "productId": "prod_hoodie",
+          "title": "Premium Heavyweight Cotton Hoodie",
+          "price": 5200,
+          "quantity": 1,
+          "vendorId": "store_style"
+        }
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "id": "rev_1",
+      "productId": "prod_headphones",
+      "userId": "u_customer1",
+      "userName": "Customer",
+      "rating": 5,
+      "comment": "Pure sonic bliss! The ANC cuts out all ambient fan noises in my workspace. Solidly built and the ear pads are super soft.",
+      "createdAt": "2026-05-27T09:00:00Z"
+    },
+    {
+      "id": "rev_2",
+      "productId": "prod_keyboard",
+      "userId": "u_customer1",
+      "userName": "Customer",
+      "rating": 4,
+      "comment": "Keyboards tactile response is great, solid frame.",
+      "createdAt": "2026-05-27T09:05:00Z"
+    },
+    {
+      "id": "rev_3",
+      "productId": "prod_backpack",
+      "userId": "u_customer2",
+      "userName": "Jane Smith",
+      "rating": 5,
+      "comment": "Looks incredibly professional! Easily fits my 16 inch Macbook Pro, and the leather feels luxurious.",
+      "createdAt": "2026-05-26T11:20:00Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "notif_1",
+      "userId": "u_tech",
+      "message": "New order #ord_101 received for Ergonomic Mechanical Keyboard!",
+      "read": false,
+      "createdAt": "2026-05-27T08:30:14Z"
+    },
+    {
+      "id": "notif_2",
+      "userId": "u_style",
+      "message": "Your shop 'Style Studio Store' has been approved by the Administrator.",
+      "read": true,
+      "createdAt": "2026-05-22T09:00:00Z"
+    }
+  ]
+}

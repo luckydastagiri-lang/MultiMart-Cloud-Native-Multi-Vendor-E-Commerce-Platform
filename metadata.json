@@ -1,0 +1,6 @@
+{
+  "name": "MultiMart",
+  "description": "Multi-Vendor Marketplace e-commerce platform with dedicated role dashboards, search/filters, shopping cart, orders management, review system, and smart recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
